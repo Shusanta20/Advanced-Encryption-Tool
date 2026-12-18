@@ -66,7 +66,3 @@ This project is developed for educational and cybersecurity research purposes. I
 
 B.Tech in Computer Science and Engineering  
 Central Institute of Technology, Kokrajhar
-
-## License
-
-MIT License
